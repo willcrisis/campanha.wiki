@@ -1,0 +1,1 @@
+Bem-vindo à wiki da Campanha de Louvor. Aqui você encontra informações úteis sobre a campanha.
